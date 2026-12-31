@@ -28,27 +28,29 @@
     toggle.classList.toggle("active", open);
   }
 
+  let expandId = 0;
   function bindExpandable(root) {
     root.querySelectorAll(".job-card, .command-card").forEach((card) => {
       if (card.dataset.bound === "1") return;
       if (card.classList.contains("command-card") && !card.querySelector(".expand-body")) return;
+      const title = card.querySelector(".command-name, .job-top h3");
+      const body = card.querySelector(".expand-body");
+      if (!title || !body) return;
       card.dataset.bound = "1";
-      card.setAttribute("tabindex", "0");
-      card.setAttribute("role", "button");
-      card.setAttribute("aria-expanded", "false");
-      const toggleCard = () => {
-        const open = card.classList.toggle("expanded");
-        card.setAttribute("aria-expanded", open ? "true" : "false");
-      };
+      expandId += 1;
+      body.id = "expand-body-" + expandId;
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "expand-toggle";
+      while (title.firstChild) button.appendChild(title.firstChild);
+      title.appendChild(button);
+      button.setAttribute("aria-expanded", card.classList.contains("expanded") ? "true" : "false");
+      button.setAttribute("aria-controls", body.id);
+      card.querySelectorAll(".expand-arrow").forEach((arrow) => arrow.setAttribute("aria-hidden", "true"));
       card.addEventListener("click", (event) => {
         if (event.target.closest("a")) return;
-        toggleCard();
-      });
-      card.addEventListener("keydown", (event) => {
-        if (event.key === "Enter" || event.key === " ") {
-          event.preventDefault();
-          toggleCard();
-        }
+        const open = card.classList.toggle("expanded");
+        button.setAttribute("aria-expanded", open ? "true" : "false");
       });
     });
   }
@@ -79,9 +81,12 @@
     const filters = document.getElementById("command-filters");
     const count = document.getElementById("command-count");
     const categories = ["全部", ...new Set(commands.map((item) => item.category))];
-    const hiddenByDefault = new Set(["主人", "維護中"]);
+    const hiddenByDefault = new Set(["主人"]);
     const usableCount = commands.filter((item) => !hiddenByDefault.has(item.category)).length;
     const synonyms = {
+      音樂: ["音樂", "櫻花留聲機"],
+      放歌: ["音樂", "櫻花留聲機"],
+      music: ["音樂", "櫻花留聲機"],
       天氣: ["天氣", "weather", "notify"],
       空氣: ["空氣", "空氣品質", "air", "notify"],
       空氣品質: ["空氣", "空氣品質", "air", "notify"],
@@ -161,7 +166,6 @@
       clear.hidden = search.value.length === 0;
       const showingRestricted =
         activeCategory === "主人" ||
-        activeCategory === "維護中" ||
         visible.some((item) => hiddenByDefault.has(item.category));
       count.textContent = showingRestricted
         ? `顯示 ${visible.length} 個指令`
@@ -198,7 +202,10 @@
             const collapsed = group.classList.toggle("is-collapsed");
             heading.setAttribute("aria-expanded", collapsed ? "false" : "true");
           });
-          section.appendChild(heading);
+          const groupHeading = document.createElement("h2");
+          groupHeading.className = "command-group-heading";
+          groupHeading.appendChild(heading);
+          section.appendChild(groupHeading);
           list.appendChild(section);
           lastCategory = item.category;
         }

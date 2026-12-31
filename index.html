@@ -21,13 +21,27 @@
     <meta name="twitter:title" content="幽幽子 Bot｜冥界的櫻花守護者" />
     <meta name="twitter:description" content="和幽幽子一起工作、釣魚、玩小遊戲，也可以用 AI 和她聊天。幽靈幣是虛擬貨幣，不能兌換現金。" />
     <meta name="twitter:image" content="https://yuyuko-web.pages.dev/og.jpg" />
+    <link rel="canonical" href="https://yuyuko-web.pages.dev/" />
+    <meta property="og:locale" content="zh_TW" />
+    <meta property="og:site_name" content="幽幽子 Bot" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="幽幽子 Bot：冥界的櫻花守護者西行寺幽幽子" />
+    <meta name="twitter:image:alt" content="幽幽子 Bot：冥界的櫻花守護者西行寺幽幽子" />
+    <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" sizes="180x180" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700&amp;display=swap"
       rel="stylesheet"
+      media="print"
+      onload="this.media='all'"
     />
+    <noscript>
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700&amp;display=swap" />
+    </noscript>
     <link rel="stylesheet" href="css/style.css" />
     <noscript>
       <style>
@@ -59,7 +73,7 @@
         <div class="nav-actions">
           <a
             class="btn btn-primary nav-invite"
-            href="https://discord.com/oauth2/authorize?client_id=852046004550238258&amp;permissions=1374658358358&amp;scope=bot%20applications.commands"
+            href="https://discord.com/oauth2/authorize?client_id=852046004550238258&amp;permissions=1374661504086&amp;scope=bot%20applications.commands"
             aria-label="邀請幽幽子"
           >
             <span class="invite-full">邀請幽幽子</span>
@@ -92,7 +106,7 @@
           <div class="hero-actions">
             <a
               class="btn btn-primary"
-              href="https://discord.com/oauth2/authorize?client_id=852046004550238258&amp;permissions=1374658358358&amp;scope=bot%20applications.commands"
+              href="https://discord.com/oauth2/authorize?client_id=852046004550238258&amp;permissions=1374661504086&amp;scope=bot%20applications.commands"
               >邀請幽幽子賞花</a
             >
             <a class="btn btn-ghost" href="pages/features.html#demo">查看示範</a>
@@ -119,7 +133,7 @@
               <span>種漁獲</span>
             </article>
             <article class="stat glass-pink">
-              <strong>36</strong>
+              <strong>46</strong>
               <span>個可用斜線指令</span>
             </article>
           </div>
@@ -159,7 +173,40 @@
         </div>
       </section>
 
-      <section class="section section-alt" id="demo">
+      <section class="section section-alt" id="music">
+        <div class="wrap">
+          <h2>櫻花留聲機</h2>
+          <p class="section-lead">在語音頻道一起聽歌吧。幽幽子會把 SoundCloud 上的旋律帶到白玉樓～</p>
+          <div class="grid-2">
+            <article class="card">
+              <h3>如何開始聽歌</h3>
+              <p>進入語音頻道後，輸入 <code>/play &lt;歌名或連結&gt;</code>，幽幽子就會自動過來放歌。</p>
+              <ul>
+                <li>只支援 SoundCloud 歌名或連結，單曲和播放清單都可以。</li>
+                <li>使用前要先進入語音頻道，控制播放時需和幽幽子在同一個頻道。</li>
+                <li>幽幽子需要「連接」和「說話」語音權限。</li>
+                <li>閒置約 3 分鐘會自動離開；語音頻道沒有人時也會離開。</li>
+                <li>等待中的歌單上限 50 首，無法播放或只能試聽的歌曲會自動跳過。</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>隨手控制播放</h3>
+              <ul>
+                <li><code>/queue</code>、<code>/nowplaying</code>：查看歌單與正在播放的歌</li>
+                <li><code>/skip</code>、<code>/pause</code>、<code>/resume</code>：跳過、暫停或繼續播放</li>
+                <li><code>/volume &lt;0-100&gt;</code>：調整音量</li>
+                <li><code>/join</code>、<code>/stop</code>、<code>/leave</code>：呼叫幽幽子、停止播放或讓她離開</li>
+              </ul>
+            </article>
+          </div>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="pages/commands.html?category=音樂（櫻花留聲機）">查看音樂指令</a>
+            <a class="btn btn-ghost" href="pages/features.html#music">了解更多</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="demo">
         <div class="wrap">
           <h2>功能示範</h2>
           <p class="section-lead">看看幽幽子在 Discord 裡怎麼陪大家工作和釣魚。</p>
@@ -178,7 +225,7 @@
         </div>
       </section>
 
-      <section class="section" id="faq-teaser">
+      <section class="section section-alt" id="faq-teaser">
         <div class="wrap">
           <h2>邀請前常問的事</h2>
           <div class="faq">
@@ -199,7 +246,7 @@
         </div>
       </section>
 
-      <section class="section section-alt" id="invite">
+      <section class="section" id="invite">
         <div class="wrap">
           <div class="glass-pink" style="padding: 36px 24px; text-align: center;">
             <h2>準備好迎接幽幽子了嗎？</h2>
@@ -207,12 +254,12 @@
             <div class="cta-row">
               <a
                 class="btn btn-primary"
-                href="https://discord.com/oauth2/authorize?client_id=852046004550238258&amp;permissions=1374658358358&amp;scope=bot%20applications.commands"
+                href="https://discord.com/oauth2/authorize?client_id=852046004550238258&amp;permissions=1374661504086&amp;scope=bot%20applications.commands"
                 >邀請幽幽子賞花</a
               >
               <a class="btn btn-ghost" href="pages/faq.html#before">先看邀請前須知</a>
             </div>
-            <p class="page-note">請把幽幽子的身分組拖到你要管理的成員身分組上方。若不需要管理功能，可用<a href="https://discord.com/oauth2/authorize?client_id=852046004550238258&amp;permissions=274878286912&amp;scope=bot%20applications.commands">基本權限邀請連結</a>。</p>
+            <p class="page-note">請把幽幽子的身分組拖到你要管理的成員身分組上方。若不需要管理功能，可用<a href="https://discord.com/oauth2/authorize?client_id=852046004550238258&amp;permissions=274881432640&amp;scope=bot%20applications.commands">基本權限邀請連結</a>。</p>
           </div>
           <div class="pager">
             <span></span>
@@ -228,7 +275,7 @@
           <p>幽幽子 Bot 是粉絲自製的 Discord 機器人，角色原型為東方 Project 的西行寺幽幽子，與官方無關。</p>
           <p>Made with 💤 and 🍡 by Shiroko</p>
           <p>開發者：Miya253（Shiroko253）。授權 GPL-3.0。Please don't steal her snacks.</p>
-          <p>最後更新：2026 年 12 月 29 日。</p>
+          <p>最後更新：2026 年 12 月 31 日。</p>
         </div>
         <div>
           <p>

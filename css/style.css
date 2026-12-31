@@ -10,7 +10,7 @@
   --glass: rgba(255, 255, 255, 0.05);
   --max: 1120px;
   --serif: "Noto Serif TC", "Songti TC", "Noto Serif CJK TC", serif;
-  --sans: "Noto Sans TC", "PingFang TC", "Noto Sans CJK TC", sans-serif;
+  --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Microsoft JhengHei", "Noto Sans CJK TC", sans-serif;
 }
 
 *,
@@ -454,7 +454,7 @@ h1, h2, h3 { font-family: var(--serif); line-height: 1.25; }
 }
 .steps, .steps li, .card, .grid-2, .grid-3 { min-width: 0; }
 .steps li { padding: 16px; }
-code { overflow-wrap: anywhere; }
+code { overflow-wrap: break-word; word-break: keep-all; }
 .steps strong { display: block; margin-bottom: 4px; }
 
 .search-row {
@@ -663,3 +663,48 @@ code {
   .sakura-petal, .hero-character { animation: none; }
   .sakura-petal { display: none; }
 }
+
+.command-name {
+  min-width: 0;
+  overflow-wrap: break-word;
+  word-break: keep-all;
+}
+.expand-toggle {
+  display: inline;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-align: inherit;
+  line-height: inherit;
+  overflow-wrap: inherit;
+  word-break: inherit;
+  cursor: pointer;
+}
+.expand-toggle:focus-visible {
+  outline: 2px solid var(--sakura);
+  outline-offset: 3px;
+}
+.command-group-heading {
+  grid-column: 1 / -1;
+  display: block;
+  margin: 0;
+  font-size: inherit;
+  line-height: inherit;
+  text-shadow: none;
+}
+.command-group { font-weight: 400; }
+.music-help { margin: 0 0 20px; }
+#music .card li, .music-help li { color: var(--muted); }
+#music { scroll-margin-top: 84px; }
+.error-page {
+  min-height: calc(100vh - 260px);
+  display: grid;
+  place-content: center;
+  text-align: center;
+}
+.error-page .hero-character { margin-bottom: 12px; }
+.error-code { color: var(--sakura); font-family: var(--serif); font-size: 1.2rem; margin: 0; }
