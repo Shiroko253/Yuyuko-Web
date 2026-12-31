@@ -454,7 +454,7 @@ h1, h2, h3 { font-family: var(--serif); line-height: 1.25; }
 }
 .steps, .steps li, .card, .grid-2, .grid-3 { min-width: 0; }
 .steps li { padding: 16px; }
-code { overflow-wrap: break-word; word-break: keep-all; }
+code { white-space: nowrap; overflow-wrap: normal; word-break: keep-all; }
 .steps strong { display: block; margin-bottom: 4px; }
 
 .search-row {
@@ -666,7 +666,8 @@ code {
 
 .command-name {
   min-width: 0;
-  overflow-wrap: break-word;
+  white-space: nowrap;
+  overflow-wrap: normal;
   word-break: keep-all;
 }
 .expand-toggle {
@@ -708,3 +709,4 @@ code {
 }
 .error-page .hero-character { margin-bottom: 12px; }
 .error-code { color: var(--sakura); font-family: var(--serif); font-size: 1.2rem; margin: 0; }
+code.code-path { white-space: normal; overflow-wrap: anywhere; }

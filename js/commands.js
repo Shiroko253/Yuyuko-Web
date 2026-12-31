@@ -130,7 +130,7 @@ window.YUYUKO_COMMANDS = [
     category: "經濟",
     audience: "所有人",
     usage: "/credit [成員]",
-    summary: "查看自己或其他成員的借貸信譽（member），未指定時查自己。預設 10 分。歸零後不能再借。還清、非賭徒工作、連續 7 天無逾期都可恢復。",
+    summary: "查看自己或其他成員的借貸信譽，未指定時查自己。預設 10 分。歸零後不能再借。還清、非賭徒工作、連續 7 天無逾期都可恢復。",
   },
   {
     name: "/toggle_economy",

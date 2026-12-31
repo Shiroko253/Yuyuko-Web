@@ -36,7 +36,7 @@
     <noscript>
       <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700&amp;display=swap" />
     </noscript>
-    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/style.css?v=20261231" />
     <noscript>
       <style>
         .nav-toggle { display: none !important; }
@@ -81,6 +81,7 @@
         <h2>1. 我們收集的資料</h2>
         <p><strong>Discord ID：</strong>用於識別使用者和伺服器，並把幽靈幣、職業、體力、漁獲等遊戲資料對上該使用者。</p>
         <p><strong>遊戲資料：</strong>幽靈幣餘額、職業、體力值、漁獲、背包、借貸與信譽等遊戲相關資料。</p>
+        <p><strong>21 點對戰：</strong>進行中的對戰會記錄在 <code class="code-path">economy/<wbr>pvp_active_games.json</code>，內容包括伺服器、雙方玩家的 ID 和下注金額，用於機器人當機後退還賭注。</p>
         <p><strong>對話紀錄：</strong>@幽幽子或回覆她的訊息，會依使用者 ID 留在主機上。沒有提及她、也不是回覆她的私訊，會寫進私訊紀錄，每人最多留最近 100 則。這類私訊的內容和你的 Discord 使用者名稱，也會一併寫進主機的執行日誌（log）。</p>
         <p><strong>意見回饋：</strong>使用 <code>/feedback</code> 時，回饋分類與內容會連同你的 Discord 使用者名稱（含提及）、使用者 ID、頭像網址、伺服器名稱和伺服器 ID，透過 webhook 傳送給開發者。若從私訊送出，來源會標示為私訊。</p>
       </article>
@@ -137,6 +138,6 @@
         </div>
       </div>
     </footer>
-    <script src="../js/main.js"></script>
+    <script src="../js/main.js?v=20261231"></script>
   </body>
 </html>
