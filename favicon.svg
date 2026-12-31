@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="幽幽子 Bot">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#3a2458"/>
+      <stop offset="100%" stop-color="#140b22"/>
+    </radialGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#g)"/>
+  <circle cx="44" cy="18" r="8" fill="#f6e7c1" opacity="0.9"/>
+  <g fill="#f4b7c8">
+    <ellipse cx="22" cy="28" rx="7" ry="11" transform="rotate(-28 22 28)"/>
+    <ellipse cx="32" cy="24" rx="7" ry="11" transform="rotate(18 32 24)"/>
+    <ellipse cx="28" cy="36" rx="7" ry="11" transform="rotate(78 28 36)"/>
+    <ellipse cx="18" cy="38" rx="6" ry="10" transform="rotate(-70 18 38)"/>
+    <ellipse cx="36" cy="36" rx="6" ry="10" transform="rotate(50 36 36)"/>
+  </g>
+  <circle cx="28" cy="32" r="4" fill="#f8d7a8"/>
+</svg>
