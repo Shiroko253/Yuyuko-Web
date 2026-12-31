@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>常見問題｜幽幽子 Bot</title>
+    <meta name="description" content="邀請幽幽子之前可以先看的問題：權限、幽靈幣、釣魚、借貸、AI 與資料。" />
+    <meta name="theme-color" content="#1a0b2e" />
+    <meta property="og:title" content="常見問題｜幽幽子 Bot" />
+    <meta property="og:description" content="邀請前先看權限、幽靈幣、借貸、AI 與資料說明。" />
+    <meta property="og:image" content="https://yuyuko-web.pages.dev/og.jpg" />
+    <meta property="og:url" content="https://yuyuko-web.pages.dev/pages/faq.html" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="常見問題｜幽幽子 Bot" />
+    <meta name="twitter:description" content="邀請前先看權限、幽靈幣、借貸、AI 與資料說明。" />
+    <meta name="twitter:image" content="https://yuyuko-web.pages.dev/og.jpg" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <noscript>
+      <style>
+        .nav-toggle { display: none !important; }
+        .nav { flex-wrap: wrap; }
+        .nav-links { display: flex !important; position: static !important; flex-direction: row !important; flex-wrap: wrap; width: 100%; order: 3; }
+        .note { overflow-wrap: anywhere; }
+      </style>
+    </noscript>
+  </head>
+  <body>
+    <a class="skip" href="#main">跳到主要內容</a>
+    <div id="sakura-container" aria-hidden="true"></div>
+    <header class="site-header">
+      <div class="nav">
+        <a class="brand" href="../index.html"><span aria-hidden="true">🌸</span><span>幽幽子 Bot</span></a>
+        <nav class="nav-links" id="site-nav" aria-label="網站導覽">
+          <a href="../index.html">首頁</a>
+          <a href="features.html">功能</a>
+          <a href="commands.html">指令</a>
+          <a href="jobs.html">職業</a>
+          <a href="faq.html" aria-current="page">常見問題</a>
+          <a href="privacy.html">隱私</a>
+        </nav>
+        <div class="nav-actions">
+          <a class="btn btn-primary nav-invite" href="https://discord.com/oauth2/authorize?client_id=852046004550238258&amp;permissions=1374658358358&amp;scope=bot%20applications.commands" aria-label="邀請幽幽子">
+            <span class="invite-full">邀請幽幽子</span><span class="invite-short">邀請</span>
+          </a>
+          <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="選單">
+            <span class="hamburger-line"></span><span class="hamburger-line"></span><span class="hamburger-line"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" class="wrap section">
+      <header class="page-hero">
+        <h1>常見問題</h1>
+        <p class="section-lead">這裡整理邀請前最常問的事。</p>
+      </header>
+
+      <section id="before">
+        <h2>邀請前須知</h2>
+        <div class="grid-2">
+          <article class="card">
+            <h3>邀請時會看到哪些權限</h3>
+            <p>完整邀請連結與機器人裡的 <code>/invite</code> 相同。請把幽幽子的身分組拖到你要管理的成員身分組上方，才能對這些成員執行管理指令。</p>
+            <ul>
+              <li>查看頻道、傳送訊息、在討論串傳送訊息、讀取訊息紀錄：一般回覆與推播</li>
+              <li>嵌入連結、附加檔案、新增反應、使用外部表情：指令回覆與部分互動</li>
+              <li>管理訊息：<code>/clear</code>，以及少數會刪除觸發訊息的關鍵字回應</li>
+              <li>踢出、封禁、禁言：分別給 <code>/kick</code>、<code>/ban</code>、<code>/timeout</code> 與 <code>/untimeout</code></li>
+              <li>邀請時會一併要求管理頻道和管理身分組。目前的指令沒有用到這兩項；若不需要，可以改用下方的基本權限邀請連結。</li>
+            </ul>
+            <p>若不需要管理功能，可用 <a href="https://discord.com/oauth2/authorize?client_id=852046004550238258&amp;permissions=274878286912&amp;scope=bot%20applications.commands">基本權限邀請連結</a>。它不含管理訊息、頻道、身分組、踢出、封禁與禁言，因此清訊息和管理指令會無法使用。</p>
+          </article>
+          <article class="card" id="privacy">
+            <h3>AI 會讀到什麼、留下什麼</h3>
+            <ul>
+              <li>@幽幽子或回覆她時，那則訊息會送到 Groq 產生回覆。預設模型是 openai/gpt-oss-120b。</li>
+              <li>若訊息含有天氣、新聞、價格這類關鍵字，且主機有設定搜尋金鑰，問題也會送到 Tavily。每天上限 100 次，凌晨 4:00（Asia/Taipei）重置。</li>
+              <li>這些對話會依使用者 ID 寫進主機上的資料庫。一般紀錄在下一次有人叫她時，清掉超過 30 分鐘且未標成永久的內容。同一則訊息累積到 10 次，會標成永久保留。</li>
+              <li>送給 Groq 的上下文最多約最近 8 則、1800 字。</li>
+              <li>沒有提及她、也不是回覆她的私訊，會寫進主機上的私訊紀錄，每人最多留最近 100 則。</li>
+              <li>程式沒有提供關閉 AI 或關鍵字回應的指令，也沒有讓使用者自行刪除資料的指令。把機器人移出伺服器後，程式也不會自動刪除這些資料。</li>
+            </ul>
+            <p>請勿傳送密碼或其他敏感資料。AI 回覆可能不正確。更完整的說明在<a href="privacy.html">隱私與資料</a>。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" style="padding-bottom: 0;">
+        <div class="faq">
+          <details open>
+            <summary>如何邀請幽幽子到伺服器？</summary>
+            <p>點擊頁面上方的「邀請幽幽子」，選擇要加入的伺服器，確認權限後即可完成邀請。請確保你擁有「管理伺服器」權限。授權畫面顯示的名稱為 Yuyuko Saigyouji。</p>
+          </details>
+          <details>
+            <summary>幽靈幣是真的錢嗎？有什麼用？</summary>
+            <p>不是。幽靈幣是每個伺服器獨立計算的遊戲貨幣，不能換成現金，也不和其他機器人共用。可以用來購買食物恢復體力、轉帳、存進櫻花金庫（冥界國庫），或拿去玩 21 點。透過工作、賣魚、問答等活動可以賺取幽靈幣。釣魚不需要另外購買魚竿。</p>
+          </details>
+          <details>
+            <summary>可以免費使用嗎？</summary>
+            <p>邀請和使用幽幽子不需要付費。</p>
+          </details>
+          <details>
+            <summary>釣魚系統怎麼玩？</summary>
+            <p>使用 <code>/fish</code> 開始釣魚。職業會改變場景。釣到的魚可以保存，之後到 <code>/fish_shop</code> 出售。漁夫會提高傳說、神格、神秘漁獲的權重。釣魚佬每次拋竿有 30% 機率釣不到魚。釣到稀有魚時，回覆會出現「大魚大貨果然名不虛傳」。</p>
+          </details>
+          <details>
+            <summary>如何選擇職業？</summary>
+            <p>使用 <code>/choose_job</code> 選擇正職與副職。正職決定薪資範圍和體力消耗。更換職業需先用 <code>/reset_job</code>，這會清掉目前職業和工作冷卻。薪水與限制見<a href="jobs.html">職業頁</a>。</p>
+          </details>
+          <details>
+            <summary>借貸系統怎麼運作？</summary>
+            <p>使用 <code>/server_bank</code> 可以借貸。利息依金額：未滿 10 萬 10%，10 萬到未滿 100 萬 15%，100 萬到未滿 1000 萬 25%，1000 萬到未滿 1 億 40%，1 億以上 60%。期限 5 天。逾期在每週一檢查；逾期滿 7 天後，第一次懲罰會把本金加倍，之後的週期再乘 4。滿 30 天會強制還款，信譽減 1。強制還款會先扣手上的幽靈幣，不夠再扣櫻花金庫（冥界國庫）裡的個人存款，扣到的金額回到金庫。若仍不夠還清，沒還完的債務會繼續留下；之後的每週檢查若仍逾期滿 30 天，還會再強制扣款，信譽也會再減 1。信譽範圍是 0 到 10。存款本身不會另外產生利息。</p>
+          </details>
+          <details>
+            <summary>賭徒職業有什麼特別？</summary>
+            <p>賭徒無法使用 <code>/work</code>。和幽幽子玩 21 點時，實際扣除下注的 3 倍；勝利返還 6 倍，失敗失去這 3 倍本金。賭徒也不能選擇釣魚佬。</p>
+          </details>
+          <details>
+            <summary>天氣和空氣推播為什麼沒出現？</summary>
+            <p>請由具有「管理伺服器」權限的人執行 <code>/notify weather</code> 或 <code>/notify air</code>，指定頻道後，在選單中選擇國家與城市。推播會在每小時整點（UTC+8）發送。請確認幽幽子能查看該頻道並發送訊息。</p>
+          </details>
+          <details>
+            <summary>為什麼 @她 沒有回話？</summary>
+            <p>請直接 @幽幽子，或回覆她的訊息。如果她暫時沒有回應，可能是 AI 服務忙碌，請稍後再試。AI 回覆可能不正確，重要資訊請再查證。</p>
+          </details>
+          <details>
+            <summary>管理員可以關掉 AI 或關鍵字回應嗎？</summary>
+            <p>目前不行。幽幽子沒有關閉 AI 聊天或關鍵字回應的指令。管理員可以用 <code>/toggle_economy</code> 關掉幽靈幣系統。</p>
+          </details>
+          <details>
+            <summary>移除機器人後，我的資料會怎樣？</summary>
+            <p>移除幽幽子之後，遊戲資料和對話紀錄不會自動刪除，也沒有讓你自行刪除的指令。若要刪除資料，請用 <code>/feedback</code> 或 GitHub Issues 聯絡開發者。</p>
+          </details>
+          <details>
+            <summary>斷線時誰會收到通知？</summary>
+            <p>若主機有設定回報網址，斷線超過 20 秒，或短時間內斷線 3 次，開發者會收到連線異常通知。這不是發給各個伺服器管理員的通知。每天凌晨 4:00（UTC+8）會把資料做成備份。</p>
+          </details>
+          <details>
+            <summary>支援私訊和其他語言嗎？</summary>
+            <p>回覆文字以繁體中文為主，程式沒有多語言切換。@她或回覆她時，私訊裡也會走同一套 AI 流程。幽靈幣、金庫這類指令會要求在伺服器裡使用。</p>
+          </details>
+          <details>
+            <summary>遇到問題要找誰？</summary>
+            <p>遇到問題，請在 Discord 使用 <code>/feedback</code>，或到 <a href="https://github.com/Shiroko253/Yuyuko-bot/issues" rel="noopener noreferrer">GitHub Issues</a> 回報。也可以在 Discord 上尋找 Miya253。想看當下狀態，可用 <code>/ping</code> 或 <code>/stats</code>。</p>
+          </details>
+          <details>
+            <summary><code>/join</code> 和 <code>/leave</code> 能用嗎？</summary>
+            <p>目前不行。這兩個指令仍在維護，執行後會回覆暫時無法使用。</p>
+          </details>
+          <details>
+            <summary><code>/time</code> 看的是上線多久嗎？</summary>
+            <p>不是。<code>/time</code> 顯示的是幽幽子已閒置多久，也就是最後一次活動到現在過了多久。已甦醒時長在 <code>/about-bot</code>。</p>
+          </details>
+          <details>
+            <summary>原始碼在哪裡？授權是什麼？</summary>
+            <p>原始碼在 <a href="https://github.com/Shiroko253/Yuyuko-bot" rel="noopener noreferrer">github.com/Shiroko253/Yuyuko-bot</a>，授權為 GPL-3.0。開發者在程式裡署名為 Miya253（Shiroko253）。</p>
+          </details>
+        </div>
+
+        <details class="self-host glass" id="self-host">
+          <summary>自行架設時要準備什麼</summary>
+          <p>這一段給要自己跑機器人的人。一般伺服器成員可以略過。需要 Python 3.10 以上。</p>
+          <ul>
+            <li>天氣推播需要 <code>WEATHER_API_KEY</code>。若沒設定地區，預設是美國加州。</li>
+            <li>空氣推播優先用 <code>WAQI_TOKEN</code>，缺資料時再用 OpenAQ 或 Open-Meteo。</li>
+            <li>AI 對話需要 <code>GROQ_API_KEY</code>。先搜尋再回答另外需要 <code>TAVILY_API_KEY</code>，每天上限 100 次，凌晨 4 點重置。</li>
+            <li><code>/feedback</code> 需要 <code>FEEDBACK_WEBHOOK_URL</code>。沒設定時，指令會回覆無法送出。</li>
+            <li>斷線通知需要 <code>WEBHOOK_URL</code>。</li>
+            <li>商店設定目前有 38 樣商品。漁獲 106 種。問答 99 題。</li>
+          </ul>
+          <p>套件版本見<a href="tech.html">技術頁</a>。</p>
+        </details>
+
+        <div class="note glass" id="terms" style="margin-top: 18px; padding: 16px;">
+          <p>使用須知：幽靈幣不能兌換現金。AI 回覆可能不正確。請勿傳送密碼或其他敏感資料。</p>
+        </div>
+      </section>
+
+      <div class="pager">
+        <a href="jobs.html">← 上一頁：職業</a>
+        <a href="privacy.html">下一頁：隱私 →</a>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-row">
+        <div>
+          <p>幽幽子 Bot 是粉絲自製的 Discord 機器人，角色原型為東方 Project 的西行寺幽幽子，與官方無關。</p>
+          <p>Made with 💤 and 🍡 by Shiroko</p>
+          <p>開發者：Miya253（Shiroko253）。授權 GPL-3.0。Please don't steal her snacks.</p>
+          <p>最後更新：2026 年 12 月 29 日。</p>
+        </div>
+        <div>
+          <p><a href="privacy.html">隱私與資料</a> · <a href="#terms">使用須知</a> · <a href="tech.html">技術</a> · <a href="https://github.com/Shiroko253/Yuyuko-bot" rel="noopener noreferrer">GitHub</a></p>
+        </div>
+      </div>
+    </footer>
+    <script src="../js/main.js"></script>
+  </body>
+</html>

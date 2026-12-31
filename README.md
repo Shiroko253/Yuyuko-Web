@@ -1,58 +1,31 @@
-<div align="center">
+# 幽幽子 Bot 介紹頁
 
-# Yuyuko-Web
+這是 [Yuyuko Bot](https://github.com/Shiroko253/Yuyuko-bot) 的公開介紹網站。內容依當時公開的原始碼整理。視覺與部分素材沿用原本的介紹網站。
 
-[![License: GPL-3.0](https://img.shields.io/badge/License-GPL_3.0-blue.svg)](LICENSE)
+## 本機預覽
 
-<!-- Language Switcher -->
-<p>
-  <a href="README.md">
-    <img src="https://img.shields.io/badge/Language-English-blue?style=for-the-badge" alt="English">
-  </a>
-  <a href="doc/readme.zh-tw.md">
-    <img src="https://img.shields.io/badge/語言-繁體中文-pink?style=for-the-badge" alt="繁體中文">
-  </a>
-</p>
+直接用瀏覽器打開 `index.html`，或在這個資料夾執行：
 
-**Official Website for Yuyuko Bot** — A beautiful static website themed around Touhou Project's Yuyuko Saigyouji (西行寺幽幽子).
+```bash
+python3 -m http.server 8000 --bind 127.0.0.1
+```
 
-🌸 Filled with elegant Netherworld sakura and glassmorphism design.
+然後打開 `http://127.0.0.1:8000`。這是純靜態頁，不需要建置步驟。頁面之間使用相對連結，直接打開檔案或用本機伺服器都可以換頁。
 
-</div>
+## 頁面
 
-## ✨ Features
+- `index.html`：首頁，含介紹、特色摘要、示範封面、常見問題與邀請
+- `pages/features.html`：功能、開始步驟與示範影片
+- `pages/commands.html`：可搜尋、可篩選的指令
+- `pages/jobs.html`：正職與副職
+- `pages/faq.html`：常見問題、權限、AI 與資料、自行架設
+- `pages/privacy.html`：隱私與安全聲明
+- `pages/tech.html`：主要套件版本
 
-- Real-time falling sakura particle animation
-- Stunning Glassmorphism + Touhou aesthetic
-- Complete command list, job system, and technical architecture pages
-- Fully responsive design (excellent on mobile)
-- Built with Tailwind CSS + Vanilla JavaScript
+完整邀請連結使用 Discord 應用程式 ID `852046004550238258`，權限與機器人裡的 `/invite` 相同。頁面也提供一條不含管理權限的基本邀請連結。
 
-## 📄 Pages
+公開網址是 [https://yuyuko-web.pages.dev](https://yuyuko-web.pages.dev)。分享預覽圖是 `og.jpg`。每一頁都有自己的標題、描述和預覽標籤，`og:image`、`og:url` 與 `twitter:image` 使用這個網域的完整網址。
 
-- **Home** (`index.html`) — Bot introduction, features, and invite button
-- **Commands** (`pages/commands.html`) — Detailed explanations for 50+ slash commands
-- **Jobs** (`pages/jobs.html`) — Main and secondary job system (with salary, skills, and fun easter eggs)
-- **Tech Stack** (`pages/tech.html`) — Backend technologies and deployment guide
+## 部署
 
-## 🚀 Quick Deployment (GitHub Pages)
-
-1. Fork this repository
-2. Go to **Settings → Pages**
-3. Set Source to `Deploy from a branch` → `main` → `/ (root)`
-4. Save and wait for deployment
-
-Your site will be live at: `https://yourusername.github.io/Yuyuko-Web`
-
-## 🔗 Related Links
-
-- **Main Bot Repository**: [Shiroko253/Yuyuko-bot](https://github.com/Shiroko253/Yuyuko-bot)
-- **Invite Yuyuko**: [Click to Invite](https://discord.com/oauth2/authorize?client_id=YOUR_BOT_ID&permissions=8&scope=bot%20applications.commands)
-
-## 📜 License
-
-[GPL-3.0 License](LICENSE)
-
----
-
-**Made with ❤️ and sakura petals for the Touhou & Discord community**
+`main` 會自動部署到 Cloudflare Pages：`https://yuyuko-web.pages.dev`。這是純靜態網站，建置輸出目錄是儲存庫根目錄。

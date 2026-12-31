@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>功能｜幽幽子 Bot</title>
+    <meta name="description" content="幽幽子 Bot 的功能：幽靈幣、職業、釣魚、天氣推播、AI 聊天與伺服器管理。" />
+    <meta name="theme-color" content="#1a0b2e" />
+    <meta property="og:title" content="功能｜幽幽子 Bot" />
+    <meta property="og:description" content="從工作賺幽靈幣、櫻花湖釣魚，到 AI 聊天與伺服器管理。" />
+    <meta property="og:image" content="https://yuyuko-web.pages.dev/og.jpg" />
+    <meta property="og:url" content="https://yuyuko-web.pages.dev/pages/features.html" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="功能｜幽幽子 Bot" />
+    <meta name="twitter:description" content="從工作賺幽靈幣、櫻花湖釣魚，到 AI 聊天與伺服器管理。" />
+    <meta name="twitter:image" content="https://yuyuko-web.pages.dev/og.jpg" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <noscript>
+      <style>
+        .nav-toggle { display: none !important; }
+        .nav { flex-wrap: wrap; }
+        .nav-links { display: flex !important; position: static !important; flex-direction: row !important; flex-wrap: wrap; width: 100%; order: 3; }
+        .note { overflow-wrap: anywhere; }
+      </style>
+    </noscript>
+  </head>
+  <body>
+    <a class="skip" href="#main">跳到主要內容</a>
+    <div id="sakura-container" aria-hidden="true"></div>
+    <header class="site-header">
+      <div class="nav">
+        <a class="brand" href="../index.html"><span aria-hidden="true">🌸</span><span>幽幽子 Bot</span></a>
+        <nav class="nav-links" id="site-nav" aria-label="網站導覽">
+          <a href="../index.html">首頁</a>
+          <a href="features.html" aria-current="page">功能</a>
+          <a href="commands.html">指令</a>
+          <a href="jobs.html">職業</a>
+          <a href="faq.html">常見問題</a>
+          <a href="privacy.html">隱私</a>
+        </nav>
+        <div class="nav-actions">
+          <a class="btn btn-primary nav-invite" href="https://discord.com/oauth2/authorize?client_id=852046004550238258&amp;permissions=1374658358358&amp;scope=bot%20applications.commands" aria-label="邀請幽幽子">
+            <span class="invite-full">邀請幽幽子</span><span class="invite-short">邀請</span>
+          </a>
+          <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="選單">
+            <span class="hamburger-line"></span><span class="hamburger-line"></span><span class="hamburger-line"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <header class="page-hero wrap">
+        <h1>功能</h1>
+        <p class="section-lead">從工作賺錢、到櫻花湖釣魚，或請幽幽子幫忙管理伺服器。先看怎麼開始，再往下看各項功能。</p>
+      </header>
+
+      <section class="section" id="start">
+        <div class="wrap">
+          <h2>三步驟開始</h2>
+          <ol class="steps">
+            <li class="glass"><strong>邀請她</strong><span>按下「邀請幽幽子」，選擇要加入的伺服器。授權畫面顯示的名稱為 Yuyuko Saigyouji。</span></li>
+            <li class="glass"><strong>先試這幾個指令</strong><span>依序試 <code>/choose_job</code>、<code>/work</code>、<code>/balance</code>，再試試 <code>/fish</code>。</span></li>
+            <li class="glass"><strong>和她說說話</strong><span>在頻道輸入 <code>@幽幽子 你好</code>，或回覆她的訊息開始聊天。</span></li>
+          </ol>
+          <p class="page-note">管理員可選用 <code>/notify</code>，並在跳出的選單選擇地區。</p>
+        </div>
+      </section>
+
+      <section class="section section-alt">
+        <div class="wrap">
+          <h2>伺服器裡，幽幽子會做這些事</h2>
+          <div class="grid-2">
+            <article class="card" id="economy">
+              <div class="feature-icon" aria-hidden="true">💰</div>
+              <h3>深度經濟系統</h3>
+              <p>幽靈幣是每個伺服器獨立計算的遊戲貨幣。先用 <code>/choose_job</code> 選正職，再用 <code>/work</code> 工作。體力上限 20，不足時可用 <code>/shop</code> 購買食物，或到 <code>/backpack</code> 吃現有的食物，也可以把食物送給幽幽子。</p>
+              <ul>
+                <li><code>/server_bank</code> 打開櫻花金庫（冥界國庫），可存款、提款、借貸與還款</li>
+                <li>存款不會另外產生利息。借貸利息依金額為 10% 到 60%</li>
+                <li><code>/credit</code> 查看借貸信譽；<code>/pay</code> 把幽靈幣轉給其他成員</li>
+                <li>商店目前有 38 樣商品。售價是底價加上稅</li>
+              </ul>
+              <p><a href="commands.html?category=經濟">查看經濟指令</a> · <a href="jobs.html">查看職業</a></p>
+            </article>
+            <article class="card" id="fishing">
+              <div class="feature-icon" aria-hidden="true">🎣</div>
+              <h3>沉浸式釣魚</h3>
+              <p><code>/fish</code> 會依職業換場景。一般職業在岸邊，漁夫出海。釣到的魚可在 <code>/fish_shop</code> 賣掉，機率可用 <code>/fish_rates</code> 查看。漁獲目前有 106 種。</p>
+              <ul>
+                <li>漁夫會把傳說、神格、神秘漁獲的權重分別乘上 3、5、4</li>
+                <li>副職「釣魚佬」每次拋竿有 30% 機率釣不到魚。釣到稀有魚時，回覆會出現「大魚大貨果然名不虛傳」</li>
+                <li>釣魚一律使用櫻花魚竿，商店沒有高級魚竿</li>
+              </ul>
+              <p><a href="commands.html?category=釣魚">查看釣魚指令</a></p>
+            </article>
+            <article class="card">
+              <div class="feature-icon" aria-hidden="true">🎲</div>
+              <h3>21 點與問答</h3>
+              <p><code>/blackjack</code> 和幽幽子玩 21 點，可以抽牌、停牌，或雙倍下注一次。<code>/blackjack_pvp</code> 向其他成員挑戰。賭徒實際扣除下注的 3 倍，勝利返還 6 倍。</p>
+              <p><code>/quiz</code> 限時 30 秒。題庫目前 99 題。答對可得幽靈幣，並可能有最高 20% 加成。難度獎勵範圍是簡單 10–50、中等 70–500、困難 1000–10000、極限 6000–700000。</p>
+            </article>
+            <article class="card">
+              <div class="feature-icon" aria-hidden="true">🌤️</div>
+              <h3>整點天氣與空氣品質</h3>
+              <p>管理員用 <code>/notify</code> 設定天氣或空氣品質頻道。選擇頻道後，會出現地區選單。不填頻道再執行一次，就會關閉該類推播。每整點發送，時區是 UTC+8。</p>
+              <ul>
+                <li>天氣會寫氣溫、降雨和明日預報</li>
+                <li>空氣推播會寫「幽幽子幫你盯著空氣～」，並附等級與外出建議</li>
+              </ul>
+            </article>
+            <article class="card" id="chat">
+              <div class="feature-icon" aria-hidden="true">💬</div>
+              <h3>用 AI 和幽幽子聊天</h3>
+              <p>在頻道中 @幽幽子，或回覆她的訊息，就能和她進行 AI 聊天。她會先說「幽幽子正在回想中...（可能在查資料呢）」。</p>
+              <ul>
+                <li>有些問題她會先查資料再回答</li>
+                <li>頻道裡也有關鍵字回應，例如問到食物或生死</li>
+                <li>伺服器管理員目前不能在 Discord 裡關掉 AI 或這些關鍵字回應</li>
+              </ul>
+              <p><a href="faq.html#privacy">AI 會讀到什麼</a></p>
+            </article>
+            <article class="card">
+              <div class="feature-icon" aria-hidden="true">🛡️</div>
+              <h3>管理伺服器，也能舉辦抽獎</h3>
+              <p>管理員可用封禁、踢出、禁言、清訊息、抽獎與累進稅。稅金會存入櫻花金庫（冥界國庫）。稅是依幽靈幣餘額計算，不是依發言次數。</p>
+              <ul>
+                <li><code>/user_info</code> 會標出建立未滿 4 週的帳號</li>
+                <li><code>/toggle_economy</code> 可關掉該伺服器的幽靈幣</li>
+                <li><code>/start_giveaway</code> 可以舉辦抽獎</li>
+                <li>每天凌晨 4:00（UTC+8）會把資料做成備份</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="demo">
+        <div class="wrap">
+          <h2>功能示範</h2>
+          <p class="section-lead">兩部示範影片錄於測試伺服器，分別介紹職業與經濟、櫻花湖釣魚。也可以先看下方的關鍵畫面，或直接邀請後試 <code>/choose_job</code> 和 <code>/fish</code>。</p>
+          <div class="demo-grid">
+            <article class="card" id="demo-jobs">
+              <h3>職業與經濟系統</h3>
+              <video controls muted loop playsinline preload="none" poster="../imgs/poster-jobs.jpg">
+                <source src="../videos/jobs.webm" type="video/webm" />
+                你的瀏覽器不支援影片播放。
+              </video>
+              <p>選擇職業、工作賺取幽靈幣、以及體力恢復的流程。</p>
+            </article>
+            <article class="card" id="demo-fishing">
+              <h3>沉浸式釣魚體驗</h3>
+              <video controls muted loop playsinline preload="none" poster="../imgs/poster-fishing.jpg">
+                <source src="../videos/fishing.webm" type="video/webm" />
+                你的瀏覽器不支援影片播放。
+              </video>
+              <p>依職業觸發不同情境，體驗拋竿、等待與捕獲漁獲。</p>
+            </article>
+          </div>
+          <div class="still-grid">
+            <figure>
+              <a href="../imgs/still-jobs-result.jpg">
+                <img src="../imgs/still-jobs-result.jpg" alt="工作後查看幽靈幣餘額與職業的畫面" width="430" height="314" loading="lazy" decoding="async" />
+              </a>
+              <figcaption>工作之後，可以用 <code>/balance</code> 查看幽靈幣和職業。</figcaption>
+            </figure>
+            <figure>
+              <a href="../imgs/still-fishing-catch.jpg">
+                <img src="../imgs/still-fishing-catch.jpg" alt="櫻花湖釣魚結果畫面" width="462" height="382" loading="lazy" decoding="async" />
+              </a>
+              <figcaption>釣魚結果會寫出魚種、稀有度和重量。</figcaption>
+            </figure>
+            <figure>
+              <a href="../imgs/still-fishing-rates.jpg">
+                <img src="../imgs/still-fishing-rates.jpg" alt="釣魚稀有度機率圖" width="332" height="250" loading="lazy" decoding="async" />
+              </a>
+              <figcaption><code>/fish_rates</code> 會畫出目前的稀有度分布。</figcaption>
+            </figure>
+          </div>
+          <div class="pager">
+            <a href="../index.html">← 上一頁：首頁</a>
+            <a href="commands.html">下一頁：指令 →</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-row">
+        <div>
+          <p>幽幽子 Bot 是粉絲自製的 Discord 機器人，角色原型為東方 Project 的西行寺幽幽子，與官方無關。</p>
+          <p>Made with 💤 and 🍡 by Shiroko</p>
+          <p>開發者：Miya253（Shiroko253）。授權 GPL-3.0。Please don't steal her snacks.</p>
+          <p>最後更新：2026 年 12 月 29 日。</p>
+        </div>
+        <div>
+          <p><a href="privacy.html">隱私與資料</a> · <a href="faq.html#terms">使用須知</a> · <a href="tech.html">技術</a> · <a href="https://github.com/Shiroko253/Yuyuko-bot" rel="noopener noreferrer">GitHub</a></p>
+        </div>
+      </div>
+    </footer>
+    <script src="../js/main.js"></script>
+  </body>
+</html>
